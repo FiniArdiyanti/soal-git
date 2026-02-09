@@ -1,16 +1,16 @@
 class Calculator:
- def add(self, a, b):
-   return a + b
- def subtract(self, a, b):
-   return a - b
- def multiply(self, a, b):
-   return a * b
- def divide(self, a, b):
-   return a / b
- def modulo(self, a, b):
-   return a % b
- def power(self, a, b):
-   return a ** b
+ def add(self, a_zita, b_zita):
+   return a_zita + b_zita
+ def subtract(self, a_zita, b_zita):
+   return a_zita - b_zita
+ def multiply(self, a_zita, b_zita):
+   return a_zita * b_zita
+ def divide(self, a_zita, b_zita):
+   return a_zita / b_zita
+ def modulo(self, a_zita, b_zita):
+   return a_zita % b_zita
+ def power(self, a_zita, b_zita):
+   return a_zita ** b_zita
 
 if __name__ == "__main__":
  calc = Calculator()
